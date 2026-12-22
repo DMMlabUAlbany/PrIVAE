@@ -37,14 +37,11 @@ Each folder contains its own README with dependencies, training instructions, an
 If you use PrIVAE in your research, please cite our paper.
 
 ```bibtex
-@inproceedings{sadeghi2026privae,
-  title     = {Geometry-Preserving Supervised Biological Sequence Design},
-  author    = {Sadeghi, Elham and Lin, I-Hsin and Deng, Xianqi and Copp, Stacy M. and Bogdanov, Petko},
-  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
-  series    = {KDD '26},
-  year      = {2026},
-  pages     = {11948--11959},
-  publisher = {Association for Computing Machinery},
-  doi       = {10.1145/3770855.3818843}
+@inproceedings{sadeghi2026geometry,
+  title={Geometry-preserving supervised biological sequence design},
+  author={Sadeghi, Elham and Lin, I-Hsin and Deng, Xianqi and Copp, Stacy M and Bogdanov, Petko},
+  booktitle={Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 2},
+  pages={11948--11959},
+  year={2026}
 }
 ```
