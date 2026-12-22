@@ -16,7 +16,10 @@ PrIVAE is a variational autoencoder for designing biological sequences with desi
 
 ![PrIVAE workflow showing how fluorescence spectra guide graph construction, sequence encoding, and latent space regularization](./workflow.png)
 
-*Figure 1 from the paper. The workflow uses DNA-stabilized silver nanoclusters as an example.*
+*Overview of our geometry-preserving framework. We model complex biosequence properties ( e.g., fluorescence spectra) as lying on a manifold locally
+approximated by a property nearest neighbor graph (PNNG). The PNNG is utilized in two ways in our autoencoder framework: as the structure for GNN layers in
+the encoder which smooth sequence representations; and for isometric regularization of the latent space. The resulting property-organized latent space allows for
+rational design of new sequences by sampling in target property enriched regions.*
 
 PrIVAE connects sequences with similar measured properties in a nearest-neighbor graph. Graph neural network layers use these connections to smooth sequence representations in the encoder. An isometric regularizer encourages the latent space to preserve the local geometry of the property space.
 
